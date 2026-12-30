@@ -127,7 +127,7 @@ export default function CVModal({ open, onClose }: CVModalProps) {
               </button>
 
               <span className="text-sm text-[#ccc] font-medium truncate max-w-[160px] sm:max-w-xs">
-                Emmanuel Dorcas — Resume
+                Emmanuel Dorcas Temitope — Resume
               </span>
 
               {/* Page navigation */}

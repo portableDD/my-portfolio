@@ -64,7 +64,7 @@ export default function Hero() {
             </div>
             <h1 className="font-playfair text-4xl sm:text-5xl lg:text-[3.25rem] font-bold text-[#F0F0F0] leading-[1.1] mb-4">
               Emmanuel<br />
-              <span className="text-peach">Dorcas</span>
+              <span className="text-peach">Dorcas Temitope</span>
             </h1>
             <div className="flex items-center h-7">
               <span className="text-sm text-[#888]">
