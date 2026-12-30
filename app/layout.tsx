@@ -17,7 +17,7 @@ const inter = Inter({
 })
 
 export const metadata: Metadata = {
-  title: 'Emmanuel Dorcas | Full-Stack Developer & UI/UX Designer',
+  title: 'Emmanuel Dorcas Temitope | Full-Stack Developer & UI/UX Designer',
   description:
     'Full-stack developer and UI/UX designer specialising in React, Next.js, Node.js, and NestJS. Based in Kaduna, Nigeria. Building beautiful, scalable digital products.',
   keywords: [
@@ -37,16 +37,16 @@ export const metadata: Metadata = {
   authors: [{ name: 'Emmanuel Dorcas Temitope' }],
   creator: 'Emmanuel Dorcas Temitope',
   openGraph: {
-    title: 'Emmanuel Dorcas | Full-Stack Developer & UI/UX Designer',
+    title: 'Emmanuel Dorcas Temitope | Full-Stack Developer & UI/UX Designer',
     description:
       'Full-stack developer and UI/UX designer specialising in React, Next.js, Node.js, and NestJS. Building beautiful, scalable digital products.',
     type: 'website',
     locale: 'en_NG',
-    siteName: 'Emmanuel Dorcas Portfolio',
+    siteName: 'Emmanuel Dorcas Temitope Portfolio',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Emmanuel Dorcas | Full-Stack Developer & UI/UX Designer',
+    title: 'Emmanuel Dorcas Temitope | Full-Stack Developer & UI/UX Designer',
     description:
       'Full-stack developer and UI/UX designer specialising in React, Next.js, Node.js, and NestJS.',
   },

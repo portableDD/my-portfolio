@@ -9,6 +9,7 @@ const categoryMeta: Record<string, { index: string; description: string }> = {
   Backend:  { index: '02', description: 'APIs & data layers' },
   'Design & Mobile': { index: '03', description: 'Craft & cross-platform' },
   Tools:    { index: '04', description: 'Workflow & ecosystem' },
+  'Soft Skills': { index: '05', description: 'Working with people' },
 }
 
 export default function Skills() {
