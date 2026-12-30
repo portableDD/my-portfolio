@@ -8,8 +8,11 @@ import 'react-pdf/dist/Page/TextLayer.css'
 import { X, Download, Minus, Plus, Menu, ChevronLeft, ChevronRight } from 'lucide-react'
 import { personalInfo } from '@/lib/data'
 
-// Use CDN worker — avoids any Next.js webpack config
-pdfjs.GlobalWorkerOptions.workerSrc = `https://unpkg.com/pdfjs-dist@${pdfjs.version}/build/pdf.worker.min.mjs`
+// Bundled worker, served from this site instead of a third-party CDN
+pdfjs.GlobalWorkerOptions.workerSrc = new URL(
+  'pdfjs-dist/build/pdf.worker.min.mjs',
+  import.meta.url,
+).toString()
 
 const ZOOM_STEPS = [0.5, 0.6, 0.75, 1.0, 1.25, 1.5, 2.0]
 const DEFAULT_ZOOM = 3 // index → 1.0
