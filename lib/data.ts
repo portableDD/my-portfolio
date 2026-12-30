@@ -40,12 +40,29 @@ export type Experience = {
   role: string
   period: string
   current: boolean
-  type: 'full-time' | 'part-time' | 'volunteer' | 'training' | 'opensource'
+  type: 'full-time' | 'part-time' | 'volunteer' | 'training' | 'opensource' | 'freelance'
   description: string[]
   techStack: string[]
 }
 
 export const experiences: Experience[] = [
+  {
+    id: 8,
+    company: 'RYN Education Hub (RYN Academy)',
+    tabLabel: 'RYN Academy',
+    role: 'Full-Stack Developer (Freelance)',
+    period: 'Sep 2026 – Present',
+    current: true,
+    type: 'freelance',
+    description: [
+      'Building a client\'s education platform for online tutoring, teacher training, teacher recruitment and placement, and affiliates.',
+      'Built the website in Next.js, React and Tailwind CSS, and the API in NestJS, TypeORM and PostgreSQL.',
+      'Integrated Flutterwave and Paystack payments, each confirmed with the provider before access is granted.',
+      'Built role-based access for every user type, from learners to admins.',
+      'Deployed on Vercel, Render and Neon, with CI on GitHub Actions.',
+    ],
+    techStack: ['Next.js', 'React', 'Tailwind CSS', 'NestJS', 'TypeORM', 'PostgreSQL', 'Flutterwave', 'Paystack', 'GitHub Actions'],
+  },
   {
     id: 1,
     company: 'Trailblazer Technology Solution',
@@ -103,9 +120,9 @@ export const experiences: Experience[] = [
     current: true,
     type: 'opensource',
     description: [
-      'Led frontend and backend efforts on NexaFx, a decentralised Web3 currency exchange platform.',
+      'Led frontend and backend efforts on NexaFx, a decentralised ticketing platform built with NestJS and Next.js.',
       'Contributed to 15+ open-source projects across blockchain, infrastructure, and developer tooling.',
-      'Enhanced UI/UX and resolved issues in the OnlyDust core platform.',
+      'Improved UI/UX and fixed design issues in the OnlyDust core platform.',
       'Participated in compiler tooling and developer experience improvements in the Starknet/Cairo ecosystem.',
       'Collaborated on Web3 experiments including NFT tools and Chain Mail.',
     ],
@@ -122,11 +139,10 @@ export const experiences: Experience[] = [
     description: [
       'Completed a 6-month software development training covering backend, mobile development, and data analysis.',
       'Built dynamic backends for blog and school management applications.',
-      'Implemented file upload with Amazon S3.',
-      'Built mobile apps (food app, school management) using React Native.',
-      'Co-led a team of 6 building a backend for a task management and event tracking platform.',
+      'Built mobile apps for use cases such as food ordering and school management.',
+      'In a team of 6, worked on the backend of a task management system that tracks assignments and progress.',
     ],
-    techStack: ['Node.js', 'NestJS', 'React Native', 'AWS S3', 'TypeScript'],
+    techStack: ['Node.js', 'NestJS', 'TypeScript'],
   },
   {
     id: 6,
@@ -208,7 +224,7 @@ export const projects: Project[] = [
     id: 3,
     title: 'Sefa Medical',
     description:
-      'A healthcare super admin platform built in a team of six where she served as co-team lead. Owned the Overview and Finance tabs of a full admin panel covering patients, staff, pharmacy, labs, and analytics.',
+      'A healthcare super admin platform built in a team of six, which she led. Owned the Overview and Finance tabs of a full admin panel covering patients, staff, pharmacy, labs, and analytics.',
     image: '/projects/hospital.png',
     category: 'frontend',
     techStack: ['React', 'JavaScript', 'Tailwind CSS', 'React Router'],
@@ -295,7 +311,7 @@ export const skills = {
 export const education = [
   {
     school: 'Nigerian Defence Academy, Kaduna State',
-    degree: 'PDGCS',
+    degree: 'PGDCS',
     period: 'Jul 2025 – Nov 2026',
   },
   {

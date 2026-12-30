@@ -74,12 +74,14 @@ export default function About() {
               projects, and eventually a structured training programme at{' '}
               <span className="text-[#F0F0F0]">Leadway Assurance</span> where I expanded into
               full-stack development — building backends, managing databases, developing mobile
-              apps, and co-leading a team.
+              apps, and working in a team of six.
             </p>
             <p className="text-[#888888] leading-relaxed text-base">
               Today I work as a Backend Developer Trainee at{' '}
               <span className="text-[#F0F0F0]">Leadway Assurance</span>, work as a Backend
-              Developer at <span className="text-[#F0F0F0]">Trailblazer Technology Solution</span>, develop frontend
+              Developer at <span className="text-[#F0F0F0]">Trailblazer Technology Solution</span>, build an education platform for{' '}
+              <span className="text-[#F0F0F0]">RYN Academy</span> as a freelance Full-Stack
+              Developer, develop frontend
               products at <span className="text-[#F0F0F0]">Zerocardless (BuyRMB)</span>, and
               contribute to open-source Web3 projects via the{' '}
               <span className="text-[#F0F0F0]">Drip platform</span> — often all at once.
