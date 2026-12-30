@@ -48,17 +48,19 @@ export type Experience = {
 export const experiences: Experience[] = [
   {
     id: 1,
-    company: 'Trailblazer',
+    company: 'Trailblazer Technology Solution',
     tabLabel: 'Trailblazer',
     companyUrl: 'https://trailblazing-website.vercel.app/',
-    role: 'Backend Developer (Volunteer)',
+    role: 'Backend Developer',
     period: 'Aug 2025 – Present',
     current: true,
-    type: 'volunteer',
+    type: 'full-time',
     description: [
-      'Volunteering as a backend developer, contributing to the organization\'s technical infrastructure.',
+      'Responsible for the company\'s product APIs and managing the database.',
+      'Authored technical documentation and guidelines for the product using Swagger.',
+      'Working with NestJS and PostgreSQL.',
     ],
-    techStack: ['Node.js', 'NestJS'],
+    techStack: ['NestJS', 'PostgreSQL', 'Swagger', 'TypeScript'],
   },
   {
     id: 2,
@@ -287,7 +289,23 @@ export const skills = {
   ],
   'Design & Mobile': ['Figma', 'UI/UX Design', 'React Native', 'Responsive Design', 'Shadcn UI'],
   Tools: ['Git', 'GitHub', 'Open Source', 'Drip', 'Blockchain / Web3'],
+  'Soft Skills': ['Team Collaboration', 'Teaching', 'Communication'],
 }
+
+export const education = [
+  {
+    school: 'Nigerian Defence Academy, Kaduna State',
+    degree: 'B.A. (Ed)',
+    period: 'Jul 2025 – Nov 2026',
+  },
+  {
+    school: 'Adekunle Ajasin University, Akungba-Akoko, Ondo State',
+    degree: 'B.A. (Ed)',
+    period: 'Dec 2015 – Aug 2022',
+  },
+]
+
+export const languages = ['Yoruba', 'English']
 
 export const awards = [
   { title: 'Frontend Developer', org: 'Leadway Assurance', year: '2024' },

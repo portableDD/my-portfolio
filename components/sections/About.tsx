@@ -1,8 +1,8 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { awards } from '@/lib/data'
-import { Code2, Server, Palette, Trophy } from 'lucide-react'
+import { awards, education, languages } from '@/lib/data'
+import { Code2, Server, Palette, Trophy, GraduationCap } from 'lucide-react'
 import { Card, CardContent } from '@/components/ui/card'
 import {
   fadeUp,
@@ -78,12 +78,35 @@ export default function About() {
             </p>
             <p className="text-[#888888] leading-relaxed text-base">
               Today I work as a Backend Developer Trainee at{' '}
-              <span className="text-[#F0F0F0]">Leadway Assurance</span>, volunteer as a Backend
-              Developer at <span className="text-[#F0F0F0]">Trailblazer</span>, develop frontend
+              <span className="text-[#F0F0F0]">Leadway Assurance</span>, work as a Backend
+              Developer at <span className="text-[#F0F0F0]">Trailblazer Technology Solution</span>, develop frontend
               products at <span className="text-[#F0F0F0]">Zerocardless (BuyRMB)</span>, and
               contribute to open-source Web3 projects via the{' '}
               <span className="text-[#F0F0F0]">Drip platform</span> — often all at once.
             </p>
+
+            {/* Education */}
+            <div className="pt-4">
+              <div className="flex items-center gap-2 mb-4">
+                <GraduationCap className="h-4 w-4 text-peach" />
+                <h3 className="text-sm font-medium text-[#F0F0F0] uppercase tracking-widest">
+                  Education
+                </h3>
+              </div>
+              <div className="space-y-2">
+                {education.map((e) => (
+                  <div key={e.school} className="flex items-center justify-between gap-4">
+                    <span className="text-sm text-[#888888]">
+                      {e.degree} — <span className="text-[#F0F0F0]">{e.school}</span>
+                    </span>
+                    <span className="text-xs text-peach font-mono whitespace-nowrap">{e.period}</span>
+                  </div>
+                ))}
+              </div>
+              <p className="text-sm text-[#888888] mt-3">
+                Languages: <span className="text-[#F0F0F0]">{languages.join(', ')}</span>
+              </p>
+            </div>
 
             {/* Awards */}
             <div className="pt-4">
