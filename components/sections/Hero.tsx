@@ -1,6 +1,6 @@
 'use client'
 
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import Image from 'next/image'
 import { motion } from 'framer-motion'
 import { FaGithub, FaLinkedinIn, FaBehance, FaDiscord } from 'react-icons/fa'
@@ -36,10 +36,15 @@ const cellAnim = {
 export default function Hero() {
   const role = useTypewriter(personalInfo.roles, 80, 40, 2200)
   const [cvOpen, setCvOpen] = useState(false)
+  // Mount the CV viewer (and its PDF library) only after it is first opened
+  const [cvLoaded, setCvLoaded] = useState(false)
+  useEffect(() => {
+    if (cvOpen) setCvLoaded(true)
+  }, [cvOpen])
 
   return (
     <>
-    <CVModal open={cvOpen} onClose={() => setCvOpen(false)} />
+    {cvLoaded && <CVModal open={cvOpen} onClose={() => setCvOpen(false)} />}
     <section id="hero" className="relative min-h-screen flex items-center section-padding pt-24">
       {/* Background glows */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">

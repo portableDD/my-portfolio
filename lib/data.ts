@@ -1,3 +1,5 @@
+export const siteUrl = 'https://dorcas-temitope.vercel.app'
+
 export const personalInfo = {
   name: 'Emmanuel Dorcas Temitope',
   shortName: 'Dorcas',
@@ -267,7 +269,7 @@ export const projects: Project[] = [
     title: 'Surglife Medical',
     description:
       'A UI/UX design for a mobile healthcare app enabling patients to consult doctors online, book appointments, view medical records, and schedule surgeries — designed entirely in Figma.',
-    image: '/projects/surglife.svg',
+    image: '/projects/surglife.webp',
     category: 'design',
     techStack: ['Figma', 'UI/UX Design'],
     links: {

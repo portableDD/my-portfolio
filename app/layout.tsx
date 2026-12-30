@@ -3,6 +3,7 @@ import { Playfair_Display, Inter } from 'next/font/google'
 import './globals.css'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
+import { personalInfo, siteUrl, socialLinks } from '@/lib/data'
 
 const playfair = Playfair_Display({
   subsets: ['latin'],
@@ -17,6 +18,8 @@ const inter = Inter({
 })
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
+  alternates: { canonical: '/' },
   title: 'Emmanuel Dorcas Temitope | Full-Stack Developer & UI/UX Designer',
   description:
     'Full-stack developer and UI/UX designer specialising in React, Next.js, Node.js, and NestJS. Based in Kaduna, Nigeria. Building beautiful, scalable digital products.',
@@ -64,6 +67,16 @@ export const metadata: Metadata = {
   },
 }
 
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: personalInfo.name,
+  jobTitle: 'Software Developer',
+  url: siteUrl,
+  address: { '@type': 'PostalAddress', addressLocality: 'Kaduna', addressCountry: 'NG' },
+  sameAs: socialLinks.filter((l) => l.label !== 'Discord').map((l) => l.url),
+}
+
 export default function RootLayout({
   children,
 }: {
@@ -72,6 +85,10 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${playfair.variable} ${inter.variable}`}>
       <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
         <Navbar />
         <main>{children}</main>
         <Footer />
