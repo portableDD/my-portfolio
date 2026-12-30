@@ -295,7 +295,7 @@ export const skills = {
 export const education = [
   {
     school: 'Nigerian Defence Academy, Kaduna State',
-    degree: 'B.A. (Ed)',
+    degree: 'PDGCS',
     period: 'Jul 2025 – Nov 2026',
   },
   {
